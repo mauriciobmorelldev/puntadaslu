@@ -1,0 +1,11 @@
+<svg width="140" height="140" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="140" height="140" rx="28" fill="#F4EDE4"/>
+  <path d="M0 20H140" stroke="#E2D6C8" stroke-width="1"/>
+  <path d="M0 48H140" stroke="#E2D6C8" stroke-width="1"/>
+  <path d="M0 76H140" stroke="#E2D6C8" stroke-width="1"/>
+  <path d="M0 104H140" stroke="#E2D6C8" stroke-width="1"/>
+  <path d="M20 0V140" stroke="#E2D6C8" stroke-width="1"/>
+  <path d="M50 0V140" stroke="#E2D6C8" stroke-width="1"/>
+  <path d="M80 0V140" stroke="#E2D6C8" stroke-width="1"/>
+  <path d="M110 0V140" stroke="#E2D6C8" stroke-width="1"/>
+</svg>
